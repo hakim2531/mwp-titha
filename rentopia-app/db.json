@@ -1,0 +1,23 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "title": "Sewa Kamera Mirrorless",
+      "price": 85000,
+      "image": "https://assets.techverse.asia/media/2023/04/30/1682839303_644e170765cd7_s2ayiS78TDCiZrOf0bQb.jpg",
+      "category": "electronics",
+      "rating": { "rate": 4.8, "count": 120 },
+      "likes": 0
+    },
+    {
+      "id": "2",
+      "title": "Tenda Camping 4 Orang",
+      "price": 45000,
+      "image": "https://www.alltrekoutdoor.com/cdn/shop/files/tentasticnew2.jpg?v=1760948980",
+      "category": "camping",
+      "rating": { "rate": 4.5, "count": 85 },
+      "likes": 0
+    }
+  ],
+  "cart": []
+}

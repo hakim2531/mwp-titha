@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RENTOPIA | Sewa Apa Saja</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+    <div id="toast-container" class="toast-container"></div>
+
+    <nav class="navbar">
+    <div class="nav-left-group">
+        <div class="menu-icon">☰</div>
+        <div class="logo"><h3>RENTOPIA</h3></div>
+    </div>
+
+    <div class="header-right-icons">
+        <div class="icon-btn">
+            <ion-icon name="heart-outline"></ion-icon>
+        </div>
+
+        <div class="icon-btn">
+            <ion-icon name="notifications-outline"></ion-icon>
+            <span class="dot-red"></span>
+        </div>
+
+        <div class="cart-icon" id="cart-icon">
+            <ion-icon name="cart-outline"></ion-icon>
+            <span class="badge" id="cart-count">0</span>
+        </div>
+    </div>
+</nav>
+
+    <section class="profile-web">
+        <div class="container-web">
+            <div class="profile-card">
+                <div class="profile-text-group">
+                    <h2 class="hello-text">Halo, User!</h2>
+                    <p><ion-icon name="location"></ion-icon> Surabaya, ID</p>
+                </div>
+                <div class="avatar-wrapper">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyHZw4vwI3OD9sE8V0b1bu-R7wXE83KzX9lg&s"
+                        alt="Zaldy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="hero-web">
+        <div class="container-web">
+            <div class="hero-box-full">
+                <div class="hero-overlay-content">
+                    <h1 class="hero-tagline">SEWA APA SAJA!</h1>
+                    <button class="hero-action-btn">Mulai Sewa Sekarang</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="recommend-section">
+        <div class="main-container">
+            <div class="recommend-header">
+                <h3>Rekomendasi untukmu</h3>
+                <div class="filter-box-container">
+                    <button class="filter-box-trigger" id="filterBtn">
+                        <span id="current-filter-text">Berdasarkan</span>
+                        <ion-icon name="chevron-down-outline" id="arrow-icon"></ion-icon>
+                    </button>
+                    <div class="filter-dropdown-content" id="filterDropdown">
+                        <div class="filter-item" onclick="applyFilter('Terdekat')">Terdekat</div>
+                        <div class="filter-item" onclick="applyFilter('Ikuti')">Ikuti</div>
+                        <div class="filter-item" onclick="applyFilter('Peringkat Atas')">Peringkat Atas</div>
+                    </div>
+                </div>
+            </div>
+            <div class="reco-scroll-wrapper">
+                <div id="reco-product-list" class="reco-grid-horizontal"></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="search-section">
+        <div class="main-container">
+            <div class="search-filter-container">
+                <div class="search-input-group">
+                    <ion-icon name="search-outline"></ion-icon>
+                    <input type="text" id="searchInput" placeholder="Lagi butuh apa?">
+                </div>
+                <div class="filter-controls-group">
+                    <div class="filter-controls-group">
+                        <select id="categoryFilter">
+                            <option value="all">Semua Kategori</option>
+                            <option value="electronics">Elektronik</option>
+                            <option value="camping">Camping</option>
+                            <option value="men's clothing">Pakaian Pria</option>
+                        </select>
+                        <select id="sortOptions">
+                            <option value="default">Urutkan</option>
+                            <option value="priceLowHigh">Harga: Murah ke Mahal</option>
+                            <option value="priceHighLow">Harga: Mahal ke Murah</option>
+                            <option value="nameAZ">Nama: A–Z</option>
+                    </select>
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <section class="products">
+        <div class="main-container">
+            <h3>Eksplor Produk</h3>
+            <div id="main-product-list" class="catalog-grid-full"></div>
+        </div>
+   <section class="products">
+        </section>
+
+    <footer class="footer-premium">
+        <div class="main-container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h3>RENTOPIA</h3>
+                    <p>Sewa apa saja, kapan saja, di mana saja.</p>
+                </div>
+                <div class="footer-links">
+                    <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                    <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Rentopia Team 3.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+</body>
+
+</html>
